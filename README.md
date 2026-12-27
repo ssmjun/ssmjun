@@ -1,6 +1,12 @@
 I'm interested in AI for science, particularly time series foundation models and materials property prediction.
 
-<a href="https://www.linkedin.com/in/minjun-son-00b82222b/"><img src="./assets/linkedin.svg" alt="LinkedIn" width="24" height="24"></a>&ensp;<a href="https://scholar.google.com/citations?user=5pEpsJEAAAAJ&amp;hl=en"><img src="./assets/google-scholar.svg" alt="Google Scholar" title="Google Scholar" width="24" height="24"></a>&ensp;</a>
+<a href="https://scholar.google.com/citations?user=5pEpsJEAAAAJ&amp;hl=en"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/links/scholar-dark.svg">
+  <img src="./assets/links/scholar.svg" alt="Google Scholar" width="153" height="36">
+</picture></a>&ensp;<a href="https://www.linkedin.com/in/minjun-son-00b82222b/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/links/linkedin-dark.svg">
+  <img src="./assets/links/linkedin.svg" alt="LinkedIn" width="111" height="36">
+</picture></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/e287e9637380d51dc05c813a890b240196653ea9/assets/snake-dark.svg">
