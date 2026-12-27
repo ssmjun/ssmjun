@@ -1,4 +1,4 @@
-I'm interested in AI for science, especially time series foundation models and machine learning interatomic potentials.
+I'm interested in AI for science, particularly time series foundation models, materials property prediction, and machine learning interatomic potentials.
 
 <a href="https://www.linkedin.com/in/minjun-son-00b82222b/"><img src="./assets/linkedin.svg" alt="LinkedIn" width="24" height="24"></a>
 

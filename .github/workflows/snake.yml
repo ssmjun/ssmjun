@@ -41,7 +41,7 @@ jobs:
           if ! git ls-files --error-unmatch assets/snake.svg >/dev/null 2>&1; then
             if [[ ! -s README.md ]]; then
               cat > README.md <<'INTRO'
-          I'm interested in AI for science, especially time series foundation models and machine learning interatomic potentials.
+          I'm interested in AI for science, particularly time series foundation models, materials property prediction, and machine learning interatomic potentials.
 
           [LinkedIn](https://www.linkedin.com/in/minjun-son-00b82222b/)
           INTRO
