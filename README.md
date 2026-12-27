@@ -1,4 +1,4 @@
-I'm interested in AI for science, particularly time series foundation models, materials property prediction.
+I'm interested in AI for science, particularly time series foundation models and materials property prediction.
 
 <a href="https://www.linkedin.com/in/minjun-son-00b82222b/"><img src="./assets/linkedin.svg" alt="LinkedIn" width="24" height="24"></a>
 
