@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="111" height="36" viewBox="0 0 111 36">
 <title>LinkedIn</title>
 <rect x="0" y="0" width="111" height="36" rx="9" fill="#162b4b" stroke="none"/>
-<rect x="13" y="19" width="6" height="6" rx="1.4" fill="#24467b" stroke="none"/>
-<rect x="13" y="11" width="6" height="6" rx="1.4" fill="#3666ae" stroke="none"/>
-<rect x="21" y="19" width="6" height="6" rx="1.4" fill="#629bef" stroke="none"/>
-<rect x="21" y="11" width="6" height="6" rx="1.4" fill="#a4caff" stroke="none"/>
+<g transform="translate(12 10) scale(0.6666666666666666)">
+  <rect width="24" height="24" rx="2" fill="#5686df"/>
+  <g fill="#fff">
+    <circle cx="5.34" cy="5.42" r="2.04"/>
+    <path d="M3.56 8.97h3.56v11.47H3.56zM9.34 8.97h3.41v1.57h.05C13.27 9.64 14.44 8.68 16.17 8.68 19.78 8.68 20.45 11.05 20.45 14.14V20.44H16.89V14.86C16.89 13.53 16.86 11.81 15.03 11.81 13.17 11.81 12.89 13.26 12.89 14.77V20.44H9.34Z"/>
+  </g>
+</g>
 <text x="66.5" y="22.7" text-anchor="middle" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="600" fill="#c2d9ff">LinkedIn</text>
 </svg>
