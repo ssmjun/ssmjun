@@ -1,0 +1,67 @@
+name: Profile snake
+
+on:
+  push:
+    paths:
+      - '.github/workflows/snake.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '23 0 * * *'  # Daily at 09:23 in Seoul
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-snake
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'ssmjun/ssmjun' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Generate light and dark animations
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake.svg?palette=github-light&color_snake=#24292f
+            assets/snake-dark.svg?palette=github-dark&color_snake=#e6edf3
+
+      - name: Set up the profile once and save updated animations
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -s assets/snake.svg
+          test -s assets/snake-dark.svg
+
+          if ! git ls-files --error-unmatch assets/snake.svg >/dev/null 2>&1; then
+            if [[ ! -s README.md ]]; then
+              cat > README.md <<'INTRO'
+          I'm interested in AI for science, especially time series foundation models and machine learning interatomic potentials.
+
+          [LinkedIn](https://www.linkedin.com/in/minjun-son-00b82222b/)
+          INTRO
+            fi
+            if ! grep -Fq 'assets/snake.svg' README.md; then
+              cat >> README.md <<'SNAKE'
+
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg">
+            <source media="(prefers-color-scheme: light)" srcset="./assets/snake.svg">
+            <img alt="A snake eating my GitHub contributions" src="./assets/snake.svg" width="100%">
+          </picture>
+          SNAKE
+            fi
+            git add -- README.md
+          fi
+
+          git add -- assets/snake.svg assets/snake-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update contribution snake'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
