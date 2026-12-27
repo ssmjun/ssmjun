@@ -38,6 +38,9 @@ jobs:
           test -s assets/snake.svg
           test -s assets/snake-dark.svg
 
+          # Trim the side margins to align the grid with the profile links.
+          sed -i 's/viewBox="-16 -32 880 192" width="880"/viewBox="0 -32 848 192" width="848"/' assets/snake.svg assets/snake-dark.svg
+
           if ! git ls-files --error-unmatch assets/snake.svg >/dev/null 2>&1; then
             if [[ ! -s README.md ]]; then
               cat > README.md <<'INTRO'
