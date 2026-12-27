@@ -64,4 +64,14 @@ jobs:
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m 'Update contribution snake'
+
+          # Each animation revision has a distinct URL, even if a client ignores query strings.
+          revision=$(git rev-parse HEAD)
+          if [[ -f README.md ]]; then
+            sed -E -i "s#https://raw\\.githubusercontent\\.com/ssmjun/ssmjun/[a-f0-9]{40}/assets/(snake(-dark)?\\.svg)#https://raw.githubusercontent.com/ssmjun/ssmjun/$revision/assets/\\1#g" README.md
+            git add -- README.md
+            if ! git diff --cached --quiet; then
+              git commit -m 'Link profile to the latest snake revision'
+            fi
+          fi
           git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
