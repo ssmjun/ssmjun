@@ -10,5 +10,3 @@ I'm interested in AI for science, particularly time series foundation models and
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/389968c57c3db2b0db1be9a44f93ce7c9b8cb0a9/assets/snake.svg">
   <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/ssmjun/ssmjun/389968c57c3db2b0db1be9a44f93ce7c9b8cb0a9/assets/snake.svg" width="100%">
 </picture>
-
-generated with [Platane/snk](https://github.com/Platane/snk)
