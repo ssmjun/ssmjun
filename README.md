@@ -6,7 +6,7 @@ I'm interested in AI for science, particularly time series foundation models and
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/389968c57c3db2b0db1be9a44f93ce7c9b8cb0a9/assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/389968c57c3db2b0db1be9a44f93ce7c9b8cb0a9/assets/snake.svg">
-  <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/ssmjun/ssmjun/389968c57c3db2b0db1be9a44f93ce7c9b8cb0a9/assets/snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/8f9b7166e0c495752378d733b1bf1d733de04aeb/assets/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/8f9b7166e0c495752378d733b1bf1d733de04aeb/assets/snake.svg">
+  <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/ssmjun/ssmjun/8f9b7166e0c495752378d733b1bf1d733de04aeb/assets/snake.svg" width="100%">
 </picture>
