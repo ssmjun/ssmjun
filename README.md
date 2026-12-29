@@ -1,6 +1,7 @@
-I'm interested in AI for science, particularly time series foundation models and materials property prediction.
+Exploring [foundation models for manufacturing](https://arxiv.org/abs/2612.21660) and materials science.
 
 <div align="left">
+  <a href="./assets/Minjun_Son_Resume_Public.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/links/resume-dark.svg"><img src="./assets/links/resume.svg" alt="Resume (PDF)" width="106" height="36" align="middle"></picture></a>&nbsp;
   <a href="https://scholar.google.com/citations?user=5pEpsJEAAAAJ&amp;hl=en"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/e68e9526be37116377038d8621588a1ac2fce953/assets/links/scholar-dark.svg"><img src="https://raw.githubusercontent.com/ssmjun/ssmjun/e68e9526be37116377038d8621588a1ac2fce953/assets/links/scholar.svg" alt="Google Scholar" width="153" height="36" align="middle"></picture></a>&nbsp;
   <a href="https://www.linkedin.com/in/minjun-son-00b82222b/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/e68e9526be37116377038d8621588a1ac2fce953/assets/links/linkedin-dark.svg"><img src="https://raw.githubusercontent.com/ssmjun/ssmjun/e68e9526be37116377038d8621588a1ac2fce953/assets/links/linkedin.svg" alt="LinkedIn" width="111" height="36" align="middle"></picture></a>
 </div>
