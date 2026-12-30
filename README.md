@@ -7,7 +7,7 @@ Exploring [foundation models for manufacturing](https://arxiv.org/abs/2612.21660
 </div>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/8f9b7166e0c495752378d733b1bf1d733de04aeb/assets/snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/8f9b7166e0c495752378d733b1bf1d733de04aeb/assets/snake.svg">
-  <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/ssmjun/ssmjun/8f9b7166e0c495752378d733b1bf1d733de04aeb/assets/snake.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/674a23100afc11c85a6032383a22dac6e9311a5a/assets/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ssmjun/ssmjun/674a23100afc11c85a6032383a22dac6e9311a5a/assets/snake.svg">
+  <img alt="A snake eating my GitHub contributions" src="https://raw.githubusercontent.com/ssmjun/ssmjun/674a23100afc11c85a6032383a22dac6e9311a5a/assets/snake.svg" width="100%">
 </picture>
